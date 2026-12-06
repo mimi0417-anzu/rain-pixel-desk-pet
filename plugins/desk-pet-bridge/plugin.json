@@ -1,0 +1,8 @@
+{
+  "name": "desk-pet-bridge",
+  "displayName": "DeskPet Bridge",
+  "version": "1.0.0",
+  "description": "黑白小狗桌面宠物实时状态联动桥接插件（0 Token，纯本地状态同步）。",
+  "author": "Rain & Antigravity",
+  "logo": "assets/logo.svg"
+}
