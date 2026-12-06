@@ -1,0 +1,7 @@
+*.log
+*.tmp
+state.json
+dock-config.json
+window-pos.json
+.DS_Store
+Thumbs.db
